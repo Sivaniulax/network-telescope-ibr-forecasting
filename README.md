@@ -2,7 +2,7 @@
 
 **A comparative study of statistical, machine learning and deep learning models (ARIMA, Random Forest, RNN, LSTM) for predicting daily unsolicited TCP traffic seen by an active network telescope.**
 
-M.Sc. thesis, M.Sc. Data Science, PSG College of Technology (Anna University), November 2023.
+Undergraduate thesis (seventh-semester project), M.Sc. Data Science, PSG College of Technology (Anna University), November 2023.
 Research carried out at the **CSIR Fourth Paradigm Institute (CSIR-4PI), Bengaluru**, through the CSIR SPARK research programme.
 
 📄 **[Read the full thesis (PDF)](thesis/Sivani_U_MSc_Thesis_Network_Telescope_Forecasting.pdf)**
@@ -115,10 +115,10 @@ Python · NumPy · Pandas · scikit-learn · TensorFlow / Keras · SciPy · Plot
 ## Citation
 
 ```bibtex
-@mastersthesis{sivani2023telescope,
+@misc{sivani2023telescope,
   author  = {Sivani U},
   title   = {Application of DL and ML Techniques towards a Prediction Framework of Active Network Telescope Data},
-  school  = {PSG College of Technology, Anna University},
+  howpublished = {Undergraduate thesis, PSG College of Technology, Anna University},
   address = {Coimbatore, India},
   year    = {2023},
   month   = {November},
